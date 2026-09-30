@@ -1,1 +1,15 @@
-venv
+/whisper.cpp
+# Virtual Environment
+venv/
+
+# Local Third-Party Dependencies (compiled locally)
+whisper.cpp/
+
+# Python Cache & Compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS System Files
+.DS_Store
