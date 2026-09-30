@@ -78,6 +78,8 @@ live-copilot/
 ├── plans/
 │   ├── architecture.md            <-- Architectural design document
 │   └── implementation.md          <-- Granular phase-by-phase development checklist
+├── troubleshooting-tips/
+│   └── whisper-cpp.md             <-- Troubleshooting build & usage for whisper.cpp
 ├── config/
 │   ├── Modelfile-copilot          <-- Custom Ollama Modelfile with Resume & Projects
 │   └── settings.json              <-- Custom trigger words, volume threshold configs
