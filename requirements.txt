@@ -1,0 +1,15 @@
+# Core Audio Streaming & Input Processing
+sounddevice>=0.4.6      # Robust CoreAudio interfacing on macOS
+numpy>=1.24.0           # Audio buffer mathematical handling
+
+# Backend WebSocket & Orchestration Server
+fastapi>=0.100.0        # High-performance async API
+uvicorn[standard]>=0.22 # ASGI server for WebSocket streaming
+websockets>=11.0        # Pure python fast websocket protocol
+httpx>=0.24.0           # Async HTTP client for communicating with Ollama
+
+# LLM Client Library
+ollama>=0.1.0           # Standard client for prompt handling and streaming
+
+# CLI User Interface
+rich>=13.0.0            # Beautiful terminal UI layout and streaming text rendering
