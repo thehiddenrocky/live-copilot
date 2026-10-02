@@ -432,10 +432,11 @@ class AudioRouter:
             text, latency = self.transcribe_audio_file(filepath)
 
             if text:
-                # Extract newly added words
+                # Extract newly added words from the 5-second sliding window
                 new_phrase = self.get_new_phrase(last_text, text)
                 if new_phrase.strip():
-                    print(f"💬 [Interviewer Live]: {text} (STT Latency: {latency:.1f}ms)")
+                    # Print ONLY the newly appended incremental words to avoid repeating the full 5s window in the terminal
+                    print(f"💬 [Interviewer Live]: {new_phrase.strip()} (STT Latency: {latency:.1f}ms)")
                     if on_transcribe_cb:
                         on_transcribe_cb(new_phrase)
                     last_text = text

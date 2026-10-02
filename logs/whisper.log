@@ -5,27 +5,27 @@ whisper_init_with_params_no_state: gpu_device = 0
 whisper_init_with_params_no_state: dtw        = 0
 ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
 ggml_metal_library_init: using embedded metal library
-ggml_metal_library_compile_all: compiled 'fa' library in 0.013 sec
-ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.014 sec
-ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.004 sec
 ggml_metal_library_compile_all: compiled 'quantize' library in 0.002 sec
-ggml_metal_library_compile_all: compiled 'softmax' library in 0.002 sec
-ggml_metal_library_compile_all: compiled 'norm' library in 0.001 sec
-ggml_metal_library_compile_all: compiled 'unary' library in 0.013 sec
-ggml_metal_library_compile_all: compiled 'binbcast' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.001 sec
 ggml_metal_library_compile_all: compiled 'reduce' library in 0.001 sec
 ggml_metal_library_compile_all: compiled 'tri' library in 0.014 sec
-ggml_metal_library_compile_all: compiled 'ssm' library in 0.014 sec
-ggml_metal_library_compile_all: compiled 'wkv' library in 0.001 sec
-ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.012 sec
-ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.013 sec
-ggml_metal_library_compile_all: compiled 'rope' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.014 sec
 ggml_metal_library_compile_all: compiled 'conv' library in 0.014 sec
 ggml_metal_library_compile_all: compiled 'upscale' library in 0.001 sec
 ggml_metal_library_compile_all: compiled 'argsort' library in 0.001 sec
-ggml_metal_library_compile_all: compiled 'pool' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.001 sec
 ggml_metal_library_compile_all: compiled 'misc' library in 0.001 sec
-ggml_metal_library_compile_all: loaded 20 libraries from embedded data in 0.015 sec (max single = 0.015 sec)
+ggml_metal_library_compile_all: loaded 20 libraries from embedded data in 0.016 sec (max single = 0.015 sec)
 ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
 ggml_metal_device_init: GPU name:   MTL0 (Apple M3)
 ggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)
@@ -628,3 +628,1538 @@ system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO =
 
 operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
 
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+olling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on int
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+erviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interview
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+er_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: in
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+terviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp infere
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+nce on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+system_info: n_threads = 4 / 8 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+operator(): processing 'interviewer_rolling.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = en, task = transcribe, timestamps = 1 ...
+
+
+whisper_print_timings:     load time =   140.89 ms
+whisper_print_timings:     fallbacks =  13 p /   0 h
+whisper_print_timings:      mel time =  2512.97 ms
+whisper_print_timings:   sample time =  3035.18 ms /     1 runs (  3035.18 ms per run)
+whisper_print_timings:   encode time = 13605.74 ms /   260 runs (    52.33 ms per run)
+whisper_print_timings:   decode time =  6673.25 ms /  2696 runs (     2.48 ms per run)
+whisper_print_timings:   batchd time =   395.97 ms /   286 runs (     1.38 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 7087878.00 ms
+ggml_metal_free: deallocating
+ interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+Received request: interviewer_rolling.wav
+Successfully loaded interviewer_rolling.wav
+Running whisper.cpp inference on interviewer_rolling.wav
+
+Caught signal 2, shutting down gracefully...
